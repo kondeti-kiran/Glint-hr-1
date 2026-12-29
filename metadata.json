@@ -1,0 +1,6 @@
+{
+  "name": "GlintHR",
+  "description": "GlintHR workforce platform sign-in and people operations workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
